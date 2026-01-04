@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GHOST_PROTOCOL_V5_ULTIMATE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="scanlines"></div>
+    <div class="noise"></div>
+
+    <div class="terminal" id="terminal">
+        <div id="header">
+            <pre>
+  ____  _   _  ___  ____  _____ 
+ / ___|| | | |/ _ \/ ___||_   _|
+| |  _ | |_| | | | \___ \  | |  
+| |_| ||  _  | |_| |___) | | |  
+ \____||_| |_|\___/|____/  |_|  
+            </pre>
+            <p>V.5.0 - NETWORK INTERCEPTOR TOOL</p>
+        </div>
+
+        <div id="output"></div>
+        
+        <div id="input-zone" class="hidden">
+            <div class="input-line">
+                <span class="prompt">ROOT@SYSTEM:~$ TARGET_IMEI_1 >></span>
+                <input type="text" id="imei1" maxlength="15" autocomplete="off">
+            </div>
+            <div class="input-line">
+                <span class="prompt">ROOT@SYSTEM:~$ TARGET_IMEI_2 >></span>
+                <input type="text" id="imei2" maxlength="15" autocomplete="off">
+            </div>
+            <button id="btn-hack" onclick="startHack()">[ INITIATE BRUTE FORCE ]</button>
+        </div>
+
+        <div id="network-zone" class="hidden">
+            <p class="section-title">--- ISP DATABASE INJECTION ---</p>
+            
+            <div class="network-bar-group">
+                <span class="net-label">CLARO_PE [G5]</span>
+                <div class="progress-container-small"><div class="progress-bar-small" id="bar-claro"></div></div>
+            </div>
+            
+            <div class="network-bar-group">
+                <span class="net-label">MOVISTAR_LIMA</span>
+                <div class="progress-container-small"><div class="progress-bar-small" id="bar-movistar"></div></div>
+            </div>
+
+            <div class="network-bar-group">
+                <span class="net-label">ENTEL_CORP_DATA</span>
+                <div class="progress-container-small"><div class="progress-bar-small" id="bar-entel"></div></div>
+            </div>
+
+            <div class="network-bar-group">
+                <span class="net-label">TELEFONICA_GLOBAL</span>
+                <div class="progress-container-small"><div class="progress-bar-small" id="bar-tele"></div></div>
+            </div>
+        </div>
+
+        <div id="usb-zone" class="hidden blinking-border">
+            <p class="warning">⚠️ HARDWARE SECURITY TRIGGERED ⚠️</p>
+            <p>SOFTWARE BYPASS FAILED.</p>
+            <p>PHYSICAL CONNECTION REQUIRED.</p>
+            <button id="btn-usb" onclick="usbConnected()">[ CONNECT VIA USB ]</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
